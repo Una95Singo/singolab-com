@@ -1,0 +1,10 @@
+# Integrations
+
+## Writing
+The Library links to original Substack articles; it does not mirror paywalled copy or wholesale text. The cache includes the new essay link supplied by Una and known published writing reused from the existing home page. `npm run refresh:house` fetches the fixed unauthenticated archive endpoint with timeout, no redirects and a strict allowlist. Metadata only: same-host HTTPS canonical path, published dates, explicitly everyone, no known drafts/paywall flags. It retains the dated cache on denial, malformed data, timeout or no eligible results. The new essay remains pinned as a known link so the demonstration does not disappear. `npm run build:house` attempts refresh before export; ordinary production build does not reach Substack. In this environment live archive/RSS return HTTP 403, so the owner follows cached verified-origin links; successful and rejected parser paths are exercised with synthetic fixtures. Verify feed access on the future CI runner before enabling scheduled refresh. If blocked there, use a curated cache or a separately approved public feed export.
+
+## Projects, music and GitHub
+Reuse Robot to Red Light as working gallery evidence, not as invented client delivery. Current site links Rx Sneakers on Apple Music; no Spotify album supplied inside this task. Keep a canonical external link rather than an embed, streaming client or autoplay. Add confirmed Spotify destination and cleared art when provided. `tools/house/public-github.mjs` is a tested opt-in public repository snapshot adapter (no token, no private repos, no claim of contribution totals); neither site invokes it. No third-party SDK, analytics tag or personal tracking was added. Show freshness or hide live activity when unavailable; do not turn failure into zero.
+
+## Deferred and prohibited by this implementation
+No fitness connector, raw activity, client data, unpublished post, location lookup, home automation, document archive or secret in browser payloads. Cloudflare, DNS, GitHub visibility, hosted analytics, and original deployment settings are unchanged.

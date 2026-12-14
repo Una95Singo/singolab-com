@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "build:house": "npm run refresh:house && SINGOLAB_HOUSE_PREVIEW=1 next build",
+    "refresh:house": "node tools/house/refresh-substack.mjs",
+    "test:house": "node tools/house/test.mjs",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "next": "^15.1.6",

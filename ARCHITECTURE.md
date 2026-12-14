@@ -1,0 +1,18 @@
+# Singolab house architecture
+
+## Current system and isolation
+Base: main at `e48b0f37dc8153822a8fb9a0f5c5d70a1d26d076` (PR #3). Prior work: the October content polish, separate permit-guide link and commentator demo. Next.js 15.5.19 and React 19 from the existing lockfile, App Router, TypeScript, Tailwind/PostCSS and CSS variables. Existing public paths include `/`, `/resume/`, `/demos/commentator/`, sitemap/robots and the 404. The Robot to Red Light app is a separate host/repository. The legacy canvas, theme, fonts, sitemap, metadata, integrations and paths remain untouched. No analytics client was found in the app source; provider-side analytics, actual branch allowlist and DNS account settings were not inspected. The live domain answered with Cloudflare headers; repository handoff describes Pages Git integration, production on main and `out/` static delivery. No in-repo deployment workflow or DNS change.
+
+The opt-in mounts at `/house/`. By default, route filenames ending in `.house.tsx` are excluded by Next's page extension configuration; the layout guard is a second check. No house page/RSC is exported by a default build. Independent synthetically drawn SVG QA files are in `public/house/`; they contain no source photographs or private materials. No house routes in legacy links or sitemap. The GitHub repository itself is public: never check in private inputs. Branch commits use Cloudflare's `[CF-Pages-Skip]` flag; never deploy or merge as part of review.
+
+## Target
+Keep static export. Each room, item and collection has an indexable-at-launch static entry point and plain anchors; in preview metadata blocks indexing. Use static server rendering for records and the plan, with small interactive components only for scene controls and the optional room plan dialog. Prefer native links and browser history to a client-owned router, a welcome gate or an animation that prevents navigation. Next's export has no server APIs, secret vault, image optimizer, ISR or dynamic fallback. Build image variants ahead of time.
+
+- **Content:** normalized items/rooms/placements/collections in `lib/house/`. Validate IDs, links, scene dimensions and relationship constraints.
+- **Scenes:** independent viewport crops and calibrated daylight states. Load one composition at a time; swap only for chosen time/quality. CSS day crossfade and masks, not a full-page filter.
+- **Progressive enhancement:** plain text and fallbacks work without hydration. No blocking autoplay. Native dialog, Esc and focus return, with a real in-document map as the no-JS path.
+- **Optional effects:** default is no runtime 3D and no animation dependency. A single opt-in experiment with measurable benefit can justify a dynamically loaded Three.js component; native still stays usable. CSS/native timing should cover scene changes. Consider GSAP only if a specifically approved scene needs a timeline CSS cannot express affordably.
+- **Editing:** use typed files and checked-in public data now. Evaluate Sanity after an actual editing bottleneck; put it behind a data adapter, use a public projection and preserve the IDs and renderer.
+- **Public release:** move house into approved paths only with redirects/canonical decisions, a release-approved content registry and asset-rights proof. Check old URLs/anchors and ownership statements first. Protect private Cellar content with separate authenticated deployment and media, never a CSS switch.
+
+Reference: [Next static export](https://nextjs.org/docs/app/guides/static-exports) and [Cloudflare Pages skip flag](https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/#skipping-a-build-via-a-commit-message).
