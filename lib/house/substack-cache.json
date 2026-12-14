@@ -1,0 +1,85 @@
+{
+  "source": "editorial-fallback",
+  "refreshedAt": null,
+  "articles": [
+    {
+      "id": "oh-my-agent",
+      "title": "Oh my agent!",
+      "summary": "An essay by Una Singo on Substack.",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/oh-my-agent"
+    },
+    {
+      "id": "remembering-why-we-dared-to-dream",
+      "title": "Remembering why we dared to dream big",
+      "summary": "On making Principal at BCG, and the people who made it thinkable.",
+      "month": "Aug 2026",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/remembering-why-we-dared-to-dream"
+    },
+    {
+      "id": "the-summer-of-ai",
+      "title": "The Summer of AI",
+      "summary": "…and it’s an extremely hot season.",
+      "month": "Jul 2026",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/the-summer-of-ai"
+    },
+    {
+      "id": "learning-ai-out-loud-ep-3-goal-for",
+      "title": "Learning AI Out Loud, EP 3: Goal for All Africa",
+      "summary": "The simplest ancestor of the large language model, built from scratch and explained by a World Cup that is repeating itself.",
+      "month": "Jun 2026",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/learning-ai-out-loud-ep-3-goal-for"
+    },
+    {
+      "id": "learning-ai-out-loud-ep-2-the-devil",
+      "title": "Learning AI Out Loud, EP 2: The Devil Wears ___",
+      "summary": "Your brain and your chatbot are running the same trick.",
+      "month": "May 2026",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/learning-ai-out-loud-ep-2-the-devil"
+    },
+    {
+      "id": "learning-ai-out-loud-ep1-wtf-is-a",
+      "title": "Learning AI Out Loud, EP 1: WTF is a Token?",
+      "summary": "An honest attempt to explain it simply.",
+      "month": "May 2026",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/learning-ai-out-loud-ep1-wtf-is-a"
+    },
+    {
+      "id": "learning-ai-out-loud-an-introduction",
+      "title": "Learning AI Out Loud: An Introduction",
+      "summary": "Demystifying language models for the curious — no technical background required.",
+      "month": "Apr 2026",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/learning-ai-out-loud-an-introduction"
+    },
+    {
+      "id": "ai-alignment-is-probabilistic-the",
+      "title": "AI Alignment Is Probabilistic. The Consequences Aren’t",
+      "summary": "No one has a crystal ball.",
+      "month": "Mar 2026",
+      "source": "substack",
+      "kind": "article",
+      "status": "published",
+      "url": "https://usingo.substack.com/p/ai-alignment-is-probabilistic-the"
+    }
+  ]
+}

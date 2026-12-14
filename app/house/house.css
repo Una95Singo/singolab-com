@@ -1,0 +1,97 @@
+.house-shell{
+ --stone:#f5efe3;--linen:#fffaf1;--ink:#2e2019;--walnut:#68412c;--accent-ink:#6046a5;--garden:#42543b;--saffron:#cc842a;
+ --line:#b4a592;--muted:#67584d;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,sans-serif;
+ background:var(--stone);color:var(--ink);min-height:100vh;font:1.0625rem/1.56 var(--sans);color-scheme:light;
+}
+.house-width{width:min(100% - 48px,77rem);margin-inline:auto}
+.house-shell :where(a){color:inherit;text-underline-offset:.2em}
+.house-shell :where(a,button,summary,input,select):focus-visible{outline:3px solid var(--accent-ink);outline-offset:3px}
+.house-shell h1,.house-shell h2{font-family:var(--serif);font-weight:400;letter-spacing:-.045em;color:var(--ink);line-height:.99;margin:0}
+.house-shell h1{font-size:clamp(3rem,7vw,5.2rem);overflow-wrap:anywhere}
+.house-shell h2{font-size:clamp(2.1rem,4vw,3.3rem)}
+.house-shell p{margin:0 0 1rem}
+.house-shell #house-main{padding-block:clamp(2.4rem,6vw,5rem) 4rem}
+.house-shell :target{scroll-margin-top:1rem}
+.house-skip{position:absolute;z-index:8;left:1rem;top:-999px;padding:1rem;background:var(--linen)}
+.house-skip:focus{top:1rem}
+.house-head{border-bottom:1px solid var(--line)}
+.house-mast{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:.65rem}
+.house-mark{font:2.1rem/1 var(--serif);letter-spacing:-.065em;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
+.house-mark span,.house-you{color:var(--accent-ink)}
+.house-mast nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 1.4rem}
+.house-mast nav a,.house-return a,.house-footer a{display:inline-flex;align-items:center;min-height:48px}
+.house-shell .house-eyebrow{font-size:.83rem;letter-spacing:.1em;color:var(--muted);margin-bottom:1.05rem}
+.house-shell .house-lede{font:clamp(1.2rem,2vw,1.5rem)/1.4 var(--serif);margin-top:1rem;max-width:32ch}
+.house-actions,.house-return{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin-top:1.55rem}
+.house-button{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:.55rem 1.05rem;border:1px solid var(--walnut);color:var(--ink);font-size:1.0625rem;text-decoration:none;background:var(--linen);line-height:1.35}
+.house-button.primary{background:var(--ink);color:var(--linen);border-color:var(--ink)}
+.house-button:hover,.house-room-cell:hover,.house-rows a:hover{box-shadow:inset 0 -3px var(--accent-ink)}
+.house-scene{display:grid;grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr);align-items:start;gap:clamp(20px,4vw,55px);margin-bottom:1.6rem}
+.house-scene-copy{padding-top:clamp(.25rem,5vw,4rem)}
+.house-view{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:var(--stage-desktop);background:#c8b8a0}
+.house-image-slot,.house-plate,.house-foreground,.house-ambient,.house-light-layer,.house-missing{position:absolute;inset:0;width:100%;height:100%}
+.house-plate img,.house-foreground img,.house-ambient{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--focal-desktop)}
+.house-foreground,.house-ambient,.house-light-layer{pointer-events:none}
+.house-light-layer{background:radial-gradient(ellipse at 62% 75%,var(--accent),transparent 63%);opacity:var(--accent-alpha);mask-image:var(--accent-mask);transition:opacity .3s ease}
+.house-scene[data-still=yes] .house-light-layer{transition:none}
+.house-old{z-index:1;pointer-events:none;animation:house-old .45s ease-out forwards}
+@keyframes house-old{to{opacity:0}}
+.house-hotspot{position:absolute;z-index:2;display:grid;place-content:center;top:clamp(24px,var(--y-desktop),calc(100% - 24px));left:clamp(24px,var(--x-desktop),calc(100% - 24px));transform:translate(-50%,-50%);width:48px;height:48px;text-decoration:none}
+.house-hotspot span{display:grid;place-content:center;border-radius:50%;width:33px;height:33px;color:white;background:var(--accent-ink);border:2px solid white;font:1.4rem/1 var(--sans)}
+.house-missing{display:grid;place-items:center}
+.house-frame-cap{padding-block:.6rem;display:flex;justify-content:space-between;gap:1rem;color:var(--muted);font-size:.84rem}
+.house-lights{border-block:1px solid var(--line)}
+.house-lights summary{cursor:pointer;min-height:48px;padding:.65rem 0}
+.house-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.7rem 1rem;padding-bottom:1rem}
+.house-controls label{display:block;color:var(--ink);font-size:.9rem}
+.house-controls select,.house-controls input,.house-controls button{color:var(--ink);width:100%;margin:.3rem 0 0;min-height:48px;accent-color:var(--accent-ink);font:inherit}
+.house-controls select,.house-controls button{background:var(--linen);border:1px solid var(--line);padding:0 .55rem}
+.house-controls output{margin-left:.4em}
+.house-explore{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(25px,5vw,70px);align-items:start}
+.house-plan-block,.house-index{margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.house-plan-block>p{margin:.85rem 0;font-size:.96rem}
+.house-plan-title{display:flex;justify-content:space-between;align-items:end;gap:1rem}
+.house-plan-title>p{font-size:.86rem;margin:0;color:var(--muted)}
+.house-plan{display:grid;grid-template-areas:'lab garden library' 'record entry gallery';grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(100px,1fr) minmax(100px,1fr);border:1px solid var(--walnut);gap:1px;background:var(--walnut)}
+.house-room-cell,.house-wing{min-width:0;min-height:48px;padding:.65rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:var(--linen);line-height:1.2;overflow-wrap:anywhere}
+.house-room-cell{text-decoration:none;font-family:var(--serif);font-size:clamp(1rem,2vw,1.35rem)}
+.house-room-cell.study{background:#e5e4d6}
+.house-room-cell[aria-current=location]{background:#ece2f1;box-shadow:inset 0 0 0 2px var(--accent-ink)}
+.house-wing{background:#e2d8c9;color:#514338;font-size:.96rem}
+.house-room-cell small,.house-wing small{display:block;font: .76rem/1.32 var(--sans);margin-top:.27rem}
+.house-rows{list-style:none;padding:0;margin:1rem 0 0}
+.house-rows li{border-bottom:1px solid var(--line)}
+.house-rows a{min-height:55px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem .4rem;text-decoration:none}
+.house-rows a span{font:1.2rem/1.24 var(--serif)}
+.house-rows small{font-size:.79rem;color:var(--muted);text-align:right}
+.house-room-content,.house-sheet,.house-text-head{max-width:46rem}
+.house-evidence{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem;margin:1.8rem 0}
+.house-evidence dt{font-weight:600}
+.house-evidence dd{margin:0}
+.house-footer{border-top:1px solid var(--line);padding-block:.75rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.3rem 1rem;color:var(--muted);font-size:.85rem}
+.house-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.house-shell .mobile-only{display:none}
+@media(max-width:700px){
+ .house-width{width:min(100% - 32px,77rem)}
+ .house-mast{min-height:65px}
+ .house-mast nav{font-size:.86rem;gap:0 .6rem}
+ .house-mark{font-size:1.8rem}
+ .house-scene,.house-explore{grid-template-columns:1fr;gap:1rem}
+ .house-scene-copy{padding-top:0}
+ .house-view{aspect-ratio:var(--stage-mobile)}
+ .house-plate img,.house-foreground img,.house-ambient{object-position:var(--focal-mobile)}
+ .house-hotspot{top:clamp(24px,var(--y-mobile),calc(100% - 24px));left:clamp(24px,var(--x-mobile),calc(100% - 24px))}
+ .house-shell .mobile-only{display:revert-layer}
+ .house-shell a.mobile-only{display:grid}
+ .house-shell .desktop-only{display:none}
+ .house-plan-block,.house-index{margin-top:1.6rem}
+}
+@media(prefers-reduced-motion:reduce){.house-old{display:none}.house-light-layer{transition:none}}
+.house-map-dialog{position:fixed;max-height:88dvh;overflow:auto;max-width:min(40rem,calc(100% - 2rem));width:100%;margin:auto;padding:1rem;background:var(--stone);color:var(--ink);border:1px solid var(--walnut)}
+.house-map-dialog::backdrop{background:rgba(33,24,20,.65)}
+.house-map-dialog>form{display:flex;justify-content:flex-end}
+.house-map-dialog>.house-plan-block{margin-top:.7rem}
+.house-collection-link{padding-top:.75rem}
+@media(max-width:700px){
+  .house-map-dialog{max-width:100%;max-height:86dvh;margin:auto 0 0;padding-bottom:max(1rem,env(safe-area-inset-bottom))}
+}
